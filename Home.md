@@ -1,0 +1,2 @@
+Welcome to the jamie-whitchelo-s-mum- wiki!
+i love my sons friends so much they are so nice to me exspecialy when they come and play some cat and mouse with me josh is my favourite its like hes done this a thousand times over
